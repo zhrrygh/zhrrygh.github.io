@@ -58,40 +58,50 @@ lang: cn
 
 [J9] Channel-Aware Predictive Optimization of UAV Communication Systems in Dense Urban Environments \
 第一作者：Wasim Ahmad；通讯作者：**Rui Zhang** \
-Computer Networks，2026 年 11 月 29 日录用。
+Computer Networks，2026 年 11 月 29 日录用。 \
+期刊参考（尚未发表）：中科院大类 3 区（2025 版）；JCR Q2，IF 4.7（2025 年度）。
 
 [<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Genetic Algorithm-Based RF Synchronization Under Harsh Wireless Conditions for Multi-Class UAV Systems.pdf) [J8] [Genetic Algorithm-Based RF Synchronization Under Harsh Wireless Conditions for Multi-Class UAV Systems](https://ieeexplore.ieee.org/document/11643779) \
 Farhan Ali, **Rui Zhang**, and Zhi Quan \
-IEEE Wireless Communications Letters, vol. 15, pp. 4633-4637, 2026（2026 年 8 月 6 日上线）, doi: 10.1109/LWC.2026.3720775.
+IEEE Wireless Communications Letters, vol. 15, pp. 4633-4637, 2026（2026 年 8 月 6 日上线）, doi: 10.1109/LWC.2026.3720775. \
+中科院大类 3 区（2025 版参考）；JCR Q1（电子与电气工程）、Q2（电信学、计算机信息系统），IF 5.1（2025 年度参考）。
 
 [<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Attitude–Pattern Coupling Antenna-Induced Non-Stationarity in Low-Altitude Air-to-Ground Channels.pdf) [J7] [Attitude–Pattern Coupling: Antenna-Induced Non-Stationarity in Low-Altitude Air-to-Ground Channels](https://ieeexplore.ieee.org/document/11618939) \
 **Rui Zhang**, Zehong Lin, Mengyu Liang, Xiaoxin Yu, Yifan Gu, Suzhi Bi, Xiao Zhang, and Zhi Quan \
-IEEE Transactions on Vehicular Technology, Early Access, pp. 1-16, 2026, doi: 10.1109/TVT.2026.3716284.
+IEEE Transactions on Vehicular Technology, Early Access, pp. 1-16, 2026, doi: 10.1109/TVT.2026.3716284. \
+中科院大类 2 区（2025 版参考）；JCR Q1，IF 7.5（2025 年度参考）。
 
 [<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 无人机姿态抖动对低空空地信道非平稳性影响的测量与分析.pdf) [J6] [无人机姿态抖动对低空空地信道非平稳性影响的测量与分析](https://signal.ejournal.org.cn/article/doi/10.12466/xhcl.2026.01.009?viewType=citedby-info) \
 林泽泓，梁梦宇，赖嘉杰，利健林，**张睿**，顾一帆，毕宿志，全智 \
-信号处理, 2026, 42(1): 95-108. DOI: 10.12466/xhcl.2026.01.009.
+信号处理, 2026, 42(1): 95-108. DOI: 10.12466/xhcl.2026.01.009. \
+中科院分区、JCR 分区及 JCR IF：未查到对应收录记录。
 
 [<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2024 Pulse_Shape-Aided_Multipath_Parameter_Estimation_for_Fine-Grained_WiFi_Sensing.pdf) [J5] [Pulse Shape-Aided Multipath Parameter Estimation for Fine-Grained WiFi Sensing](https://ieeexplore.ieee.org/document/10521606)  \
 Ke Xu, **Rui Zhang**, and He Chen \
-IEEE Transactions on Communications, vol. 72, no. 10, pp. 6116-6130, Oct. 2024, doi: 10.1109/TCOMM.2024.3397838.
+IEEE Transactions on Communications, vol. 72, no. 10, pp. 6116-6130, Oct. 2024, doi: 10.1109/TCOMM.2024.3397838. \
+中科院大类 2 区（2025 版，原定 2024 年发布）；JCR Q1（电信学），IF 8.3（2024 年度）。
 
 [<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2023 Optimizing Age of Information in Wireless Uplink Networks With Partial Observations.pdf) [J4] [Optimizing Age of Information in Wireless Uplink Networks with Partial Observations](https://ieeexplore.ieee.org/document/10093917) \
 Jingwei Liu, **Rui Zhang**, Aoyu Gong, and He Chen \
-IEEE Transactions on Communications, vol. 71, no. 7, pp. 4105-4118, July 2023, doi: 10.1109/TCOMM.2023.3265091.
+IEEE Transactions on Communications, vol. 71, no. 7, pp. 4105-4118, July 2023, doi: 10.1109/TCOMM.2023.3265091. \
+中科院大类 2 区（2023 版）；JCR Q1（电信学），IF 7.2（2023 年度）。
 
 [<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2022 Calibrated Bandit Learning for Decentralized Task Offloading in Ultra-Dense Networks.pdf) [J3] [Calibrated Bandit Learning for Decentralized Task Offloading in Ultra-Dense Networks](https://ieeexplore.ieee.org/abstract/document/9715074?casa_token=oHjZaEumGLcAAAAA:hyuB2pyiOZkI4IK_btJJqWAI2OZiR197AqLJy04RDApz47fv1ES61KpTlcNB8tF6arebAu63) \
 **Rui Zhang**, Peng Cheng, Zhuo Chen, Sige Liu, Branka Vucetic, and Yonghui Li \
-IEEE Transactions on Communications, vol. 70, no. 4, pp. 2547-2560, April 2022, doi: 10.1109/TCOMM.2022.3152262.
+IEEE Transactions on Communications, vol. 70, no. 4, pp. 2547-2560, April 2022, doi: 10.1109/TCOMM.2022.3152262. \
+中科院大类 2 区（2022 版）；JCR Q1（电信学），IF 8.3（2022 年度）。
 
 [<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2020 Online Learning Enabled Task Offloading for Vehicular Edge Computing.pdf) [J2] [Online Learning Enabled Task Offloading for Vehicular Edge Computing](https://ieeexplore.ieee.org/abstract/document/8999589) \
 **Rui Zhang**, Peng Cheng, Zhuo Chen, Sige Liu, Yonghui Li, and Branka Vucetic \
-IEEE Wireless Communications Letters, vol. 9, no. 7, pp. 928-932, July 2020, doi: 10.1109/LWC.2020.2973985.
+IEEE Wireless Communications Letters, vol. 9, no. 7, pp. 928-932, July 2020, doi: 10.1109/LWC.2020.2973985. \
+中科院大类 3 区（2020 升级版）；JCR Q1（最佳学科分区），IF 4.348（2020 年度）。
 
 [<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2019 A Learning-Based Two-Stage Spectrum Sharing Strategy With Multiple Primary Transmit Power Levels.pdf) [J1] [A Learning-Based Two-Stage Spectrum Sharing Strategy With Multiple Primary Transmit Power Levels](https://ieeexplore.ieee.org/abstract/document/8786192) \
 **Rui Zhang**, Peng Cheng, Zhuo Chen, Yonghui Li, and Branka Vucetic \
-IEEE Transactions on Signal Processing, vol. 67, no. 18, pp. 4899-4914, Sept. 2019, doi: 10.1109/TSP.2019.2932866.
+IEEE Transactions on Signal Processing, vol. 67, no. 18, pp. 4899-4914, Sept. 2019, doi: 10.1109/TSP.2019.2932866. \
+中科院大类 2 区（2019 基础版）；JCR Q1，IF 5.028（2019 年度）。
 
+*指标口径：中科院采用大类分区，[无 2024 版，2026 年起停更](https://www.lib.szu.edu.cn/er/fenqubiao)。JCR 分区和 IF 按数据年度标注；[2026 年度数据将于 2027 年发布](https://journalcitationreports.zendesk.com/hc/en-gb/articles/47808147130129-2026)，此前列 2025 年度数据供参考。*
 ### 会议及会议相关论文
 
 [<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Environment-Aware Predictive Sampling for Base Station Selection in Non-Stationary A2G Channels.pdf) [C10] Environment-Aware Predictive Sampling for Base Station Selection in Non-Stationary A2G Channels \
