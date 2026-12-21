@@ -55,8 +55,6 @@ lang: cn
 
 ## 代表性论文
 
-<small>分区采用 2025 年中科院大类分区、2026 年版 JCR（2025 年影响因子）及 CCF 第七版国际目录。中文期刊采用 CCF 2025 年科技期刊分级目录。仅列出有对应评级的项目。</small>
-
 ### 期刊论文
 
 [<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Channel-Aware Predictive Optimization of UAV Communication Systems in Dense Urban Environments.pdf) [J9] **Channel-Aware Predictive Optimization of UAV Communication Systems in Dense Urban Environments** \
