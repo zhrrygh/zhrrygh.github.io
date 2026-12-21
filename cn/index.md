@@ -56,46 +56,46 @@ lang: cn
 ## 代表性论文
 ### 期刊论文
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Channel-Aware Predictive Optimization of UAV Communication Systems in Dense Urban Environments.pdf) [J9] Channel-Aware Predictive Optimization of UAV Communication Systems in Dense Urban Environments \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Channel-Aware Predictive Optimization of UAV Communication Systems in Dense Urban Environments.pdf) [J9] **Channel-Aware Predictive Optimization of UAV Communication Systems in Dense Urban Environments** \
 Wasim Ahmad, Bakht Sher Ali, Haleem Afsar, and **Rui Zhang**<sup>*</sup> \
 Computer Networks, in press, Art. no. 113003（2026 年 12 月 18 日上线）, doi: [10.1016/j.comnet.2026.113003](https://www.sciencedirect.com/science/article/abs/pii/S1389128626010157). \
 期刊参考：中科院大类 3 区；JCR Q2，IF 4.7。
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Genetic Algorithm-Based RF Synchronization Under Harsh Wireless Conditions for Multi-Class UAV Systems.pdf) [J8] Genetic Algorithm-Based RF Synchronization Under Harsh Wireless Conditions for Multi-Class UAV Systems \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Genetic Algorithm-Based RF Synchronization Under Harsh Wireless Conditions for Multi-Class UAV Systems.pdf) [J8] **Genetic Algorithm-Based RF Synchronization Under Harsh Wireless Conditions for Multi-Class UAV Systems** \
 Farhan Ali, **Rui Zhang**<sup>*</sup>, and Zhi Quan \
 IEEE Wireless Communications Letters, vol. 15, pp. 4633-4637, 2026（2026 年 8 月 6 日上线）, doi: [10.1109/LWC.2026.3720775](https://ieeexplore.ieee.org/document/11643779). \
 中科院大类 3 区；JCR Q1、Q2，IF 5.1。
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Attitude–Pattern Coupling Antenna-Induced Non-Stationarity in Low-Altitude Air-to-Ground Channels.pdf) [J7] Attitude–Pattern Coupling: Antenna-Induced Non-Stationarity in Low-Altitude Air-to-Ground Channels \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Attitude–Pattern Coupling Antenna-Induced Non-Stationarity in Low-Altitude Air-to-Ground Channels.pdf) [J7] **Attitude–Pattern Coupling: Antenna-Induced Non-Stationarity in Low-Altitude Air-to-Ground Channels** \
 **Rui Zhang**, Zehong Lin, Mengyu Liang, Xiaoxin Yu, Yifan Gu, Suzhi Bi, Xiao Zhang, and Zhi Quan<sup>*</sup> \
 IEEE Transactions on Vehicular Technology, Early Access, pp. 1-16, 2026, doi: [10.1109/TVT.2026.3716284](https://ieeexplore.ieee.org/document/11618939). \
 中科院大类 2 区；JCR Q1，IF 7.5。
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 无人机姿态抖动对低空空地信道非平稳性影响的测量与分析.pdf) [J6] 无人机姿态抖动对低空空地信道非平稳性影响的测量与分析 \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 无人机姿态抖动对低空空地信道非平稳性影响的测量与分析.pdf) [J6] **无人机姿态抖动对低空空地信道非平稳性影响的测量与分析** \
 林泽泓，梁梦宇，赖嘉杰，利健林，**张睿**<sup>*</sup>，顾一帆，毕宿志，全智 \
 信号处理, 2026, 42(1): 95-108. DOI: [10.12466/xhcl.2026.01.009](https://signal.ejournal.org.cn/article/doi/10.12466/xhcl.2026.01.009).
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2024 Pulse_Shape-Aided_Multipath_Parameter_Estimation_for_Fine-Grained_WiFi_Sensing.pdf) [J5] Pulse Shape-Aided Multipath Parameter Estimation for Fine-Grained WiFi Sensing \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2024 Pulse_Shape-Aided_Multipath_Parameter_Estimation_for_Fine-Grained_WiFi_Sensing.pdf) [J5] **Pulse Shape-Aided Multipath Parameter Estimation for Fine-Grained WiFi Sensing** \
 Ke Xu, **Rui Zhang**, and He Chen<sup>*</sup> \
 IEEE Transactions on Communications, vol. 72, no. 10, pp. 6116-6130, Oct. 2024, doi: [10.1109/TCOMM.2024.3397838](https://ieeexplore.ieee.org/document/10521606). \
 中科院大类 2 区；JCR Q1，IF 8.3。
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2023 Optimizing Age of Information in Wireless Uplink Networks With Partial Observations.pdf) [J4] Optimizing Age of Information in Wireless Uplink Networks with Partial Observations \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2023 Optimizing Age of Information in Wireless Uplink Networks With Partial Observations.pdf) [J4] **Optimizing Age of Information in Wireless Uplink Networks with Partial Observations** \
 Jingwei Liu, **Rui Zhang**, Aoyu Gong, and He Chen<sup>*</sup> \
 IEEE Transactions on Communications, vol. 71, no. 7, pp. 4105-4118, July 2023, doi: [10.1109/TCOMM.2023.3265091](https://ieeexplore.ieee.org/document/10093917). \
 中科院大类 2 区；JCR Q1，IF 7.2。
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2022 Calibrated Bandit Learning for Decentralized Task Offloading in Ultra-Dense Networks.pdf) [J3] Calibrated Bandit Learning for Decentralized Task Offloading in Ultra-Dense Networks \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2022 Calibrated Bandit Learning for Decentralized Task Offloading in Ultra-Dense Networks.pdf) [J3] **Calibrated Bandit Learning for Decentralized Task Offloading in Ultra-Dense Networks** \
 **Rui Zhang**, Peng Cheng<sup>*</sup>, Zhuo Chen, Sige Liu, Branka Vucetic, and Yonghui Li<sup>*</sup> \
 IEEE Transactions on Communications, vol. 70, no. 4, pp. 2547-2560, April 2022, doi: [10.1109/TCOMM.2022.3152262](https://ieeexplore.ieee.org/document/9715074). \
 中科院大类 2 区；JCR Q1，IF 8.3。
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2020 Online Learning Enabled Task Offloading for Vehicular Edge Computing.pdf) [J2] Online Learning Enabled Task Offloading for Vehicular Edge Computing \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2020 Online Learning Enabled Task Offloading for Vehicular Edge Computing.pdf) [J2] **Online Learning Enabled Task Offloading for Vehicular Edge Computing** \
 **Rui Zhang**, Peng Cheng<sup>*</sup>, Zhuo Chen, Sige Liu, Yonghui Li, and Branka Vucetic \
 IEEE Wireless Communications Letters, vol. 9, no. 7, pp. 928-932, July 2020, doi: [10.1109/LWC.2020.2973985](https://ieeexplore.ieee.org/document/8999589). \
 中科院大类 3 区；JCR Q1，IF 4.348。
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2019 A Learning-Based Two-Stage Spectrum Sharing Strategy With Multiple Primary Transmit Power Levels.pdf) [J1] A Learning-Based Two-Stage Spectrum Sharing Strategy With Multiple Primary Transmit Power Levels \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2019 A Learning-Based Two-Stage Spectrum Sharing Strategy With Multiple Primary Transmit Power Levels.pdf) [J1] **A Learning-Based Two-Stage Spectrum Sharing Strategy With Multiple Primary Transmit Power Levels** \
 **Rui Zhang**, Peng Cheng<sup>*</sup>, Zhuo Chen<sup>*</sup>, Yonghui Li, and Branka Vucetic \
 IEEE Transactions on Signal Processing, vol. 67, no. 18, pp. 4899-4914, Sept. 2019, doi: [10.1109/TSP.2019.2932866](https://ieeexplore.ieee.org/document/8786192). \
 中科院大类 2 区；JCR Q1，IF 5.028。
@@ -103,43 +103,43 @@ IEEE Transactions on Signal Processing, vol. 67, no. 18, pp. 4899-4914, Sept. 20
 
 ### 会议及会议相关论文
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Environment-Aware Predictive Sampling for Base Station Selection in Non-Stationary A2G Channels.pdf) [C10] Environment-Aware Predictive Sampling for Base Station Selection in Non-Stationary A2G Channels \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Environment-Aware Predictive Sampling for Base Station Selection in Non-Stationary A2G Channels.pdf) [C10] **Environment-Aware Predictive Sampling for Base Station Selection in Non-Stationary A2G Channels** \
 Jiebin Xie, **Rui Zhang**<sup>*</sup>, Suzhi Bi, and Zhi Quan \
 2026 IEEE Global Communications Conference (GLOBECOM), Macau, China, 7-11 Dec. 2026（12 月 8 日，CRAEN-P 分会场）。
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 OTFS-Enabled Coarse-to-Fine Joint Synchronization and Localization under High Mobility.pdf) [C9] OTFS-Enabled Coarse-to-Fine Joint Synchronization and Localization under High Mobility \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 OTFS-Enabled Coarse-to-Fine Joint Synchronization and Localization under High Mobility.pdf) [C9] **OTFS-Enabled Coarse-to-Fine Joint Synchronization and Localization under High Mobility** \
 Qidong Chen, **Rui Zhang**<sup>*</sup>, Suzhi Bi, and Zhi Quan \
 2026 IEEE Global Communications Conference (GLOBECOM), Macau, China, 7-11 Dec. 2026（12 月 8 日，SAC-ISAC-3 分会场）。
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 A_Unified_Robust_Low-Rank_Framework_for_Time_Synchronization_in_Multi-Drone_Networks.pdf) [C8] A Unified Robust Low-Rank Framework for Time Synchronization in Multi-Drone Networks \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 A_Unified_Robust_Low-Rank_Framework_for_Time_Synchronization_in_Multi-Drone_Networks.pdf) [C8] **A Unified Robust Low-Rank Framework for Time Synchronization in Multi-Drone Networks** \
 Farhan Ali, **Rui Zhang**<sup>*</sup>, Liyue Xiao, and Zhi Quan<sup>*</sup> \
 2026 35th Wireless and Optical Communications Conference (WOCC), Newark, NJ, USA, 8-9 May 2026, pp. 1-6, doi: [10.1109/WOCC69802.2026.11556172](https://ieeexplore.ieee.org/document/11556172).
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2025 CornerSense Virtual Path-augmented WiFi Sensing for Human Proximity Detection Around Corners on Mobile Robots.pdf) [C7] CornerSense: Virtual Path-Augmented WiFi Sensing for Human Proximity Detection Around Corners on Mobile Robots \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2025 CornerSense Virtual Path-augmented WiFi Sensing for Human Proximity Detection Around Corners on Mobile Robots.pdf) [C7] **CornerSense: Virtual Path-Augmented WiFi Sensing for Human Proximity Detection Around Corners on Mobile Robots** \
 Jing He, **Rui Zhang**, Qijia Wang, Ruiqi Kong, and He Chen<sup>*</sup> \
 Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. 9, 4, Article 181 (December 2025), 37 pages（2025 年 12 月 2 日上线）, doi: [10.1145/3770699](https://dl.acm.org/doi/10.1145/3770699).
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2023 RF-Based Simultaneous Localization and Source Seeking for Multi-Robot Systems.pdf) [C6] RF-Based Simultaneous Localization and Source Seeking for Multi-Robot Systems \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2023 RF-Based Simultaneous Localization and Source Seeking for Multi-Robot Systems.pdf) [C6] **RF-Based Simultaneous Localization and Source Seeking for Multi-Robot Systems** \
 Ke Xu, **Rui Zhang**, and He Chen \
 2023 IEEE 24th International Workshop on Signal Processing Advances in Wireless Communications (SPAWC), Shanghai, China, 25-28 Sept. 2023, pp. 311-315, doi: [10.1109/SPAWC53906.2023.10304552](https://ieeexplore.ieee.org/document/10304552).
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2019 Learning Multiple Primary Transmit Power Levels for Smart Spectrum Sharing.pdf) [C5] Learning Multiple Primary Transmit Power Levels for Smart Spectrum Sharing \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2019 Learning Multiple Primary Transmit Power Levels for Smart Spectrum Sharing.pdf) [C5] **Learning Multiple Primary Transmit Power Levels for Smart Spectrum Sharing** \
 **Rui Zhang**, Peng Cheng, Zhuo Chen, Yonghui Li, and Branka Vucetic \
 ICC 2019 - 2019 IEEE International Conference on Communications (ICC), Shanghai, China, 20-24 May 2019, pp. 1-6, doi: [10.1109/ICC.2019.8761201](https://ieeexplore.ieee.org/document/8761201).
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2019 Outage Performance of Cooperative Deep-Space Downlink with Backbone Relaying in SBINs.pdf) [C4] Outage Performance of Cooperative Deep-Space Downlink with Backbone Relaying in SBINs \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2019 Outage Performance of Cooperative Deep-Space Downlink with Backbone Relaying in SBINs.pdf) [C4] **Outage Performance of Cooperative Deep-Space Downlink with Backbone Relaying in SBINs** \
 Houlian Gao, Jian Jiao<sup>*</sup>, **Rui Zhang**, Shaohua Wu, Shushi Gu, and Qinyu Zhang \
 Communications, Signal Processing, and Systems: Proceedings of the 2017 International Conference on Communications, Signal Processing, and Systems, pp. 872-879. Springer Singapore, 2019（2018 年 6 月 7 日上线）, doi: [10.1007/978-981-10-6571-2_106](https://link.springer.com/chapter/10.1007/978-981-10-6571-2_106).
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2019 Performance Analysis of MIMO-HARQ Schemes in LTP for Space Information Networks.pdf) [C3] Performance Analysis of MIMO-HARQ Schemes in LTP for Space Information Networks \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2019 Performance Analysis of MIMO-HARQ Schemes in LTP for Space Information Networks.pdf) [C3] **Performance Analysis of MIMO-HARQ Schemes in LTP for Space Information Networks** \
 Youjun Hu, Jian Jiao<sup>*</sup>, **Rui Zhang**, Shaohua Wu, Shushi Gu, and Qinyu Zhang \
 Communications, Signal Processing, and Systems: Proceedings of the 2017 International Conference on Communications, Signal Processing, and Systems, pp. 101-108. Springer Singapore, 2019（2018 年 6 月 7 日上线）, doi: [10.1007/978-981-10-6571-2_13](https://link.springer.com/chapter/10.1007/978-981-10-6571-2_13).
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2017 Full-duplex cooperative cognitive radio networks with wireless energy harvesting.pdf) [C2] Full-duplex cooperative cognitive radio networks with wireless energy harvesting \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2017 Full-duplex cooperative cognitive radio networks with wireless energy harvesting.pdf) [C2] **Full-duplex cooperative cognitive radio networks with wireless energy harvesting** \
 **Rui Zhang**, He Chen, Phee Lep Yeoh, Yonghui Li, and Branka Vucetic \
 2017 IEEE International Conference on Communications (ICC), Paris, France, 21-25 May 2017, pp. 1-6, doi: [10.1109/ICC.2017.7996608](https://ieeexplore.ieee.org/document/7996608).
 
-[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2017 Design and analysis of LTP-HARQ transmission scheme in OSTBC-MIMO systems for SINs.pdf) [C1] Design and analysis of LTP-HARQ transmission scheme in OSTBC-MIMO systems for SINs \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2017 Design and analysis of LTP-HARQ transmission scheme in OSTBC-MIMO systems for SINs.pdf) [C1] **Design and analysis of LTP-HARQ transmission scheme in OSTBC-MIMO systems for SINs** \
 Youjun Hu, Jian Jiao, **Rui Zhang**, Shaohua Wu, Shushi Gu, and Qinyu Zhang \
 2017 IEEE/CIC International Conference on Communications in China (ICCC), Qingdao, China, 22-24 Oct. 2017, pp. 1-6, doi: [10.1109/ICCChina.2017.8330524](https://ieeexplore.ieee.org/document/8330524).
 
