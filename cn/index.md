@@ -56,9 +56,9 @@ lang: cn
 ## 代表性论文
 ### 期刊论文
 
-[J9] Channel-Aware Predictive Optimization of UAV Communication Systems in Dense Urban Environments \
-第一作者：Wasim Ahmad；通讯作者：**Rui Zhang** \
-Computer Networks，2026 年 11 月 29 日录用。 \
+[<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Channel-Aware Predictive Optimization of UAV Communication Systems in Dense Urban Environments.pdf) [J9] [Channel-Aware Predictive Optimization of UAV Communication Systems in Dense Urban Environments](https://www.sciencedirect.com/science/article/abs/pii/S1389128626010157) \
+Wasim Ahmad, Bakht Sher Ali, Haleem Afsar, and **Rui Zhang**（通讯作者） \
+Computer Networks, in press, Art. no. 113003（2026 年 12 月 18 日上线）, doi: [10.1016/j.comnet.2026.113003](https://doi.org/10.1016/j.comnet.2026.113003). \
 期刊参考：中科院大类 3 区；JCR Q2，IF 4.7。
 
 [<img src="../images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](../pdfs/2026 Genetic Algorithm-Based RF Synchronization Under Harsh Wireless Conditions for Multi-Class UAV Systems.pdf) [J8] [Genetic Algorithm-Based RF Synchronization Under Harsh Wireless Conditions for Multi-Class UAV Systems](https://ieeexplore.ieee.org/document/11643779) \

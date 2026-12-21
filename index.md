@@ -67,9 +67,9 @@ Major : Information Engineering
 ## Publications
 ### Journals
 
-[J9] Channel-Aware Predictive Optimization of UAV Communication Systems in Dense Urban Environments \
-First author: Wasim Ahmad; corresponding author: **Rui Zhang** \
-Computer Networks, accepted on 29 Nov. 2026.
+[<img src="images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](pdfs/2026 Channel-Aware Predictive Optimization of UAV Communication Systems in Dense Urban Environments.pdf) [J9] [Channel-Aware Predictive Optimization of UAV Communication Systems in Dense Urban Environments](https://www.sciencedirect.com/science/article/abs/pii/S1389128626010157) \
+Wasim Ahmad, Bakht Sher Ali, Haleem Afsar, and **Rui Zhang** (corresponding author) \
+Computer Networks, in press, Art. no. 113003 (available online 18 Dec. 2026), doi: [10.1016/j.comnet.2026.113003](https://doi.org/10.1016/j.comnet.2026.113003).
 
 [<img src="images/pdf-icon.png" alt="PDF" style="width: 20px; vertical-align: middle;">](pdfs/2026 Genetic Algorithm-Based RF Synchronization Under Harsh Wireless Conditions for Multi-Class UAV Systems.pdf) [J8] [Genetic Algorithm-Based RF Synchronization Under Harsh Wireless Conditions for Multi-Class UAV Systems](https://ieeexplore.ieee.org/document/11643779) \
 Farhan Ali, **Rui Zhang**, and Zhi Quan \
